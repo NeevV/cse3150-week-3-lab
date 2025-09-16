@@ -49,7 +49,7 @@ double minValue(const double values[], int size) {
             minVal = values[i];
         }
     }
-    return minVal;
+    return minVal; //return minVal
 }
 
 double maxValue(const double values[], int size) {
