@@ -1,0 +1,11 @@
+# build artifacts
+/build/
+logger
+logger_app
+*.o
+*.exe
+.DS_Store
+
+# python cache / env
+__pycache__/
+venv/
